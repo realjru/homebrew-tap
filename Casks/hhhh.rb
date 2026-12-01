@@ -2,10 +2,10 @@ cask "hhhh" do
   version "0.7.1"
   sha256 "62f91aaec96c36a46660e1ae34907488c3f85bbc8f66fa4644f3023cbc46f8d6"
 
-  url "https://github.com/realjru/hhhh/releases/download/v0.7.1/hhhh-0.7.1.dmg"
+  url "https://github.com/realjru/task-trace/releases/download/v0.7.1/hhhh-0.7.1.dmg"
   name "hhhh"
   desc "Lightweight task cards summarizing context and status across AI sessions"
-  homepage "https://github.com/realjru/hhhh"
+  homepage "https://github.com/realjru/task-trace"
 
   depends_on macos: :sonoma
 
